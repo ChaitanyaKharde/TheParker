@@ -8,7 +8,7 @@ conio
 conio
 conio    
 coniooooooo  
-studio
+studio 
 studiooo         
 cpp cpp         
 conio cpp  
